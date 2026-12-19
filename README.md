@@ -58,6 +58,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python) and [Aweso
 **Utilities**
  - [BBox finder](http://bboxfinder.com/) - Select an area and get BBox information in vairous projections and formats.
  - [epsg.io](http://epsg.io/) - Coordinate systems worldwide
+ - [EUDR GeoJSON Compliance Validator](https://apify.com/nathanmyers/eudr-geojson-compliance-validator) - Validates EU Deforestation Regulation (EUDR) TRACES GeoJSON files for geometry, 6-decimal WGS84, and 4ha rules.
  - [mapskin](http://mapsk.in/) - a collection of scalable vector icons for geospatial.
  - [GeoTrellis](https://github.com/locationtech/geotrellis) - A geographic data processing engine for high performance applications that uses Spark to work with raster data. 
 
